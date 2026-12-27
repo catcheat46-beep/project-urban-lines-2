@@ -1,5 +1,4 @@
-
-name: Project Urban Line
+name: Build APK
 on:
   push:
   workflow_dispatch:
